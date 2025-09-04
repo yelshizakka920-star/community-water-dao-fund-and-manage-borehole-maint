@@ -13,6 +13,11 @@ epoch = '3.2'
 [contracts.funding]
 path = 'contracts/funding.clar'
 clarity_version = 3
+epoch = '3.2'
+
+[contracts.voting]
+path = 'contracts/voting.clar'
+clarity_version = 3
 epoch = 'latest'
 [repl.analysis]
 passes = ['check_checker']
